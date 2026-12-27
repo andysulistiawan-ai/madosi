@@ -49,7 +49,7 @@ const $ = (id) => document.getElementById(id);
   let paused = false;
   let visible = true;
   new IntersectionObserver(([entry]) => (visible = entry.isIntersecting)).observe(box);
-  setInterval(() => auto && !paused && visible && !document.hidden && aim(names[(names.indexOf(active) + 1) % names.length]), 3400);
+  setInterval(() => auto && !paused && visible && !document.hidden && aim(names[(names.indexOf(active) + 1) % names.length]), 2270);
   for (const b of buttons) b.addEventListener('click', () => {
     auto = false;
     aim(b.dataset.ke);
