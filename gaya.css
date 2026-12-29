@@ -142,7 +142,7 @@ input[type=range] { width: 100%; height: 32px; margin: 0 0 8px; accent-color: va
 .alat { display: grid; grid-template-columns: minmax(0, 58fr) minmax(0, 42fr); scroll-margin-top: 72px; }
 .alat:nth-of-type(even) { grid-template-columns: minmax(0, 42fr) minmax(0, 58fr); }
 .alat:nth-of-type(even) .panggung { order: 2; }
-.panggung { position: relative; height: clamp(520px, 47vw, 680px); overflow: hidden; background: var(--c); }
+.panggung { position: relative; align-self: stretch; min-height: clamp(520px, 47vw, 680px); overflow: hidden; background: var(--c); }
 .panggung img { position: absolute; border-radius: 12px; }
 .cerita { display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 48px var(--side) 48px clamp(28px, 4.5vw, 76px); }
 .alat:nth-of-type(even) .cerita { padding: 48px clamp(28px, 4.5vw, 76px) 48px var(--side); }
@@ -161,8 +161,9 @@ input[type=range] { width: 100%; height: 32px; margin: 0 0 8px; accent-color: va
 .panggung .sisi { right: 7%; top: 13%; width: min(43%, 340px); box-shadow: 0 18px 44px #0d0e1452; }
 .petak { left: 7%; top: 9%; width: 86%; }
 .panggung .kartu { right: 4%; bottom: 7%; width: min(66%, 480px); box-shadow: 0 14px 36px #0d0e1447; }
-.iklan1 { left: 5%; top: 9%; width: 47%; }
-.panggung .iklan2 { right: 5%; top: 13%; width: 39%; box-shadow: 0 18px 44px #0d0e1452; }
+.iklan1 { left: 5%; top: 8%; width: 43%; }
+.iklan2 { right: 5%; top: 18%; width: 43%; }
+.panggung .iklan1, .panggung .iklan2 { box-shadow: 0 18px 44px #0d0e1452; }
 .catatan { padding: 18px var(--side) 0; color: var(--muted); font-size: 15px; }
 
 /* ---------- Kenapa ---------- */
@@ -263,7 +264,7 @@ footer p { max-width: 62em; }
   .dunia { font-size: min(calc(100cqw / 44), calc(100cqh / 47)); }
   .pilih { left: 50%; bottom: 14px; transform: translateX(-50%); }
   .alat:nth-of-type(even) .panggung { order: 0; }
-  .panggung { height: 460px; }
+  .panggung { height: 460px; min-height: 0; }
   .cerita, .alat:nth-of-type(even) .cerita { padding: 32px var(--side) 60px; }
   footer { grid-template-columns: 1fr; }
 }
