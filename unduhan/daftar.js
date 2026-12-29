@@ -21,7 +21,7 @@ window.MADOSI_UNDUHAN = {
   },
   "iklan": {
     "nama": "Madosi - Iklan",
-    "versi": "1.0.0",
-    "kb": 49
+    "versi": "1.1.0",
+    "kb": 56
   }
 };
